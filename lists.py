@@ -384,6 +384,57 @@ IndexError: list assignment index out of range
 ['Max', 'Nina']
 >>> 
 
+
+>>> names = ["Nina"]
+>>> names.remove("Max")
+Traceback (most recent call last):
+  File "<python-input-248>", line 1, in <module>
+    names.remove("Max")
+    ~~~~~~~~~~~~^^^^^^^
+ValueError: list.remove(x): x not in list
+>>> names = ["Nina","Max","Rose"]
+>>> names
+['Nina', 'Max', 'Rose']
+>>> names.pop()
+'Rose'
+>>> names
+['Nina', 'Max']
+>>> names.pop(1)
+'Max'
+>>> names
+['Nina']
+>>> len names
+  File "<python-input-255>", line 1
+    len names
+        ^^^^^
+SyntaxError: invalid syntax
+>>> len(names)
+1
+>>> names.pop(1)
+Traceback (most recent call last):
+  File "<python-input-257>", line 1, in <module>
+    names.pop(1)
+    ~~~~~~~~~^^^
+IndexError: pop index out of range
+>>> print(3 + "Three")
+Traceback (most recent call last):
+  File "<python-input-258>", line 1, in <module>
+    print(3 + "Three")
+          ~~^~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'int' and 'str'
+>>> my_num = 3
+>>> print(str(my_num) + " Three")
+3 Three
+>>> str_num = "3"
+>>> str_num
+'3'
+>>> print(int(str_num) + 5)
+8
+
+
+************************************************************************************************************************************
+************************************************************************************************************************************
+
 Adding, Removing, Changing, and Finding Items in lists cheat sheet
 ------------------------------------------------------------------------------------------------------------------------------------
 action	                                method	                    returns	                possible errors
@@ -400,6 +451,31 @@ remove an item	                        my_list.remove(item)	            -	      
 remove the last item, 
 or an item at an index	                my_list.pop() or my_list.pop(pos)	item	        IndexError if pos >= len(my_list)
 
+
+
+
+
+>>> ## Prctice Types ##
+>>> 
+>>> x = 42
+>>> y = 3 / 4
+>>> x
+42
+>>> y
+0.75
+>>> a = float(5)
+>>> name = "Nina"
+>>> type(x)
+<class 'int'>
+>>> type(y)
+<class 'float'>
+>>> type(z)
+<class 'float'>
+>>> type(a)
+<class 'float'>
+>>> type(name)
+<class 'str'>
+>>> 
 
 
 '''
