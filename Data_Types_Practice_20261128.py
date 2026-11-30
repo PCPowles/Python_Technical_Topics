@@ -78,7 +78,53 @@ Hello, my name is Nina and I pay $16.0 in rent per day
 
 my_list = ['h','e','l','l','o']
 
-
+NameError: name 'my_list' is not defined
+>>> my_list = ['h','e','l','l','o']
+>>> print(my_list)
+['h', 'e', 'l', 'l', 'o']
+>>> my_list.append("!")
+>>> my_list
+['h', 'e', 'l', 'l', 'o', '!']
+>>> my_list.remove("l")
+>>> my_list
+['h', 'e', 'l', 'o', '!']
+>>> my_list_inser(2, "l")
+Traceback (most recent call last):
+  File "<python-input-40>", line 1, in <module>
+    my_list_inser(2, "l")
+    ^^^^^^^^^^^^^
+NameError: name 'my_list_inser' is not defined
+>>> my_list_insert(2, "l")
+Traceback (most recent call last):
+  File "<python-input-41>", line 1, in <module>
+    my_list_insert(2, "l")
+    ^^^^^^^^^^^^^^
+NameError: name 'my_list_insert' is not defined
+>>> my_list
+['h', 'e', 'l', 'o', '!']
+>>> my_list.insert(2, "l")
+>>> my_list
+['h', 'e', 'l', 'l', 'o', '!']
+>>> 
+>>> del my_list[0]
+>>> my_list
+['e', 'l', 'l', 'o', '!']
+>>> last_item = my_list.pop()
+>>> my_list
+['e', 'l', 'l', 'o']
+>>> last_item
+'!'
+>>> my_list[2]
+'l'
+>>> "!" in my_list
+False
+>>> my_list.sort(reverse=True)
+>>> my_list
+['o', 'l', 'l', 'e']
+>>> sorted(my_list, reverse=False)
+['e', 'l', 'l', 'o']
+>>> my_list
+['o', 'l', 'l', 'e']
 
 
 
