@@ -83,4 +83,10 @@ Hello, my name is Nina
 >>> # For formatting strings in modern Python, reach for f-strings instead.
 >>> 
 
+>>> name = "Nina"
+>>> greeting = f"Hello, {name}"
+>>> greeting
+'Hello, Nina'
+>>> 
+
 '''
