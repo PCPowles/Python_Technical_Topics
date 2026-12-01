@@ -607,6 +607,100 @@ dict_values([[], 'world', 'bar'])
 dict_items([(1, []), ('hello', 'world'), ('foo', 'bar')])
 >>> 
 
+# Mutability
+
+# Lists are mutable
+>>> my_list = [1, 2, 3]
+>>> my_list[0] = 'a'
+>>> my_list
+
+# Dictionaries are also mutable
+>>> my_dict = {"hello": "world"}
+>>> my_dict["foo"] = "bar"
+>>> my_dict
+
+# Sets are mutable, but don't support indexing or item assignment, so you have to use add() and remove()
+>>> my_set = {1, 2, 3}
+>>> my_set[0] = 'a' # This will throw a TypeError
+>>> my_set.add('a')
+>>> my_set
+
+# Tuples are immutable
+>>> my_tuple = (1, 2, 3)
+>>> my_tuple[0] = 'a' # This will throw a TypeError
+
+945am
+PS C:\dev\Python_Technical_Topics> 
+PS C:\dev\Python_Technical_Topics> & c:/dev/Python_Technical_Topics/.venv/Scripts/Activate.ps1
+(.venv) PS C:\dev\Python_Technical_Topics> python                                                     
+Python 3.15.0 (tags/v3.15.0:d220409, Oct  9 2026, 11:55:56) [MSC v.1951 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+Ctrl click to launch VS Code Native REPL (https://aka.ms/python-native-repl)
+>>> 
+>>> my_list = [1, 2, 3]
+>>> my_list[0] = a
+Traceback (most recent call last):
+  File "<python-input-2>", line 1, in <module>
+    my_list[0] = a
+                 ^
+NameError: name 'a' is not defined
+>>> my_list[0] = 'a'
+>>> my_list
+['a', 2, 3]
+>>> 
+>>> my_dict = {'hello': 'world'}
+>>> my_dict
+{'hello': 'world'}
+>>> my_dict2["foo"] = "bar"
+Traceback (most recent call last):
+  File "<python-input-8>", line 1, in <module>
+    my_dict2["foo"] = "bar"
+    ^^^^^^^^
+NameError: name 'my_dict2' is not defined. Did you mean: 'my_dict'?
+>>> my_dict["foo"] = "bar"
+>>> my_dict
+{'hello': 'world', 'foo': 'bar'}
+>>> # SETS
+>>> my_set = {1, 2, 3}
+>>> my_set[0] = a
+Traceback (most recent call last):
+  File "<python-input-13>", line 1, in <module>
+    my_set[0] = a
+                ^
+NameError: name 'a' is not defined
+>>> my_set[0] = 'a'
+Traceback (most recent call last):
+  File "<python-input-14>", line 1, in <module>
+    my_set[0] = 'a'
+    ~~~~~~^^^
+TypeError: 'set' object does not support item assignment
+>>> my_set.add('a')
+>>> my_set
+{'a', 1, 2, 3}
+>>> 
+>>> # Tuples are immutable
+>>> my_tuple = (1,2,3)
+>>> my_tuple = 'a'
+>>> my_tuple = (1,2,3)
+>>> my_tuple[0] = 'a'
+Traceback (most recent call last):
+  File "<python-input-22>", line 1, in <module>
+    my_tuple[0] = 'a'
+    ~~~~~~~~^^^
+TypeError: 'tuple' object does not support item assignment
+>>> my_tuple[3] = 'a'
+Traceback (most recent call last):
+  File "<python-input-23>", line 1, in <module>
+    my_tuple[3] = 'a'
+    ~~~~~~~~^^^
+TypeError: 'tuple' object does not support item assignment
+>>> my_tuple[0] = 'a'
+Traceback (most recent call last):
+  File "<python-input-24>", line 1, in <module>
+    my_tuple[0] = 'a'
+    ~~~~~~~~^^^
+TypeError: 'tuple' object does not support item assignment
+>>> 
 
 
 
