@@ -359,12 +359,95 @@ x= 4, y=1
 x= 4, y=2
 >>> 
 
-# Break & Continue
+# (Optional) Break & Continue
 
 
+>>> for name in names:
+...     print(f"Hello, {name}")
+...     if name == "Nina":
+...         print(f"Found {name}")
+...         break
+...         
+Hello, Rose
+Hello, Max
+Hello, Nina
+Found Nina
+>>> 
 
 
+>>> for name in names:
+...     print(f"Hello, {name}")
+...     if name == "Nina":
+...         print(f"Found {name}")
+...         continue
+...         
+Hello, Rose
+Hello, Max
+Hello, Nina
+Found Nina
+Hello, Philip
+>>> 
 
+
+# names.py
+
+names = ["Jimmy","Rose","Max","Nina","Phillip"]
+
+for name in names:
+    if len(name) != 4:
+        continue
+    
+    print(f"Hello, {name}")
+
+    if name == "Nina":
+        break
+
+print("Done")
+
+# Using break and continue in nested loops.
+>>> names = ["Rose", "Max", "Nina"]
+>>> target_letter = 'x'
+>>> for name in names:
+...     print(f"{name} in outer loop")
+...     for char in name:
+...         if char == target_letter:
+...             print(f"Found {name} with letter: {target_letter}")
+...             print("Breaking out of inner loop")
+...             break
+...             
+Rose in outer loop
+Max in outer loop
+Found Max with letter: x
+Breaking out of inner loop
+Nina in outer loop
+
+
+>>> count = 0
+>>> while True:
+...     count += 1
+...     print(count)
+...     if count == 5:
+...         print(f"Count of {count} reached")
+...         continue
+...     elif count == 10:
+...         break
+...         
+1
+2
+3
+4
+5
+Count of 5 reached
+6
+7
+8
+9
+10
+>>> 
+
+*** Be careful that your condition will eventually be met, 
+or else your program will get stuck in an infinite loop. 
+For production use, it’s better to use asynchronous programming.
 
 
 
