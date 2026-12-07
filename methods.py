@@ -41,9 +41,31 @@ print(isinstance(my_car, Car))
 
 '''
 
-
-
-
+(.venv) PS C:\dev\Python_Technical_Topics> python methods.py
+A Car has 4 wheels
+my_car has 6 wheels
+my_car has 4 wheels
+<class '__main__.Car'>
+(.venv) PS C:\dev\Python_Technical_Topics> & c:/dev/Python_Technical_Topics/.venv/Scripts/python.exe c:/dev/Python_Technical_Topics/methods.py
+A Car has 4 wheels
+my_car has 6 wheels
+my_car has 4 wheels
+<class '__main__.Car'>
+True
+True
+False
+True
+(.venv) PS C:\dev\Python_Technical_Topics> python
+Python 3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+Ctrl click to launch VS Code Native REPL (https://aka.ms/python-native-repl)
+>>> issubclass(bool, int)
+True
+>>> issubclass(bool, object)
+True
+>>> issubclass(int, object)
+True
+>>> 
 
 
 '''
